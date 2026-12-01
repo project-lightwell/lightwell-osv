@@ -2,7 +2,7 @@
   "schema_version": "1.9.2",
   "id": "RHLW-2026-3813366f0e43c8bd",
   "published": "2026-11-19T15:59:11Z",
-  "modified": "2026-11-27T12:30:16Z",
+  "modified": "2026-12-01T20:12:20Z",
   "severity": [
     {
       "type": "CVSS_V3",
@@ -68,7 +68,7 @@
     }
   ],
   "summary": "Lightwell Security Advisory: aircompressor 0.21.0.rhlw-00007",
-  "details": "Red Hat Lightwell has released io.airlift:aircompressor 0.21.0.rhlw-00007 with backported fixes for CVE-2024-36114 and CVE-2025-67721.\n\nCVE-2024-36114: Decompressors can crash the JVM and leak memory content in Aircompressor\n\nCVE-2025-67721: Aircompressor's Snappy and LZ4 Java-based decompressor implementation can leak information from reused output buffer\n\nThis patched artifact is a drop-in replacement for io.airlift:aircompressor 0.21.0 from Maven Central.",
+  "details": "Red Hat Lightwell has released io.airlift:aircompressor 0.21.0.rhlw-00007 with backported fixes for CVE-2024-36114 and CVE-2025-67721.\n\nCVE-2024-36114: Decompressors can crash the JVM and leak memory content in Aircompressor\n\nCVE-2025-67721: Aircompressor's Snappy and LZ4 Java-based decompressor implementation can leak information from reused output buffer\n\nThis patched artifact is a drop-in replacement for io.airlift:aircompressor 0.21 from Maven Central.",
   "upstream": [
     "CVE-2024-36114",
     "CVE-2025-67721",
@@ -83,7 +83,7 @@
         "purl": "pkg:maven/io.airlift/aircompressor"
       },
       "versions": [
-        "0.21.0"
+        "0.21"
       ],
       "ranges": [
         {
@@ -100,7 +100,7 @@
       ],
       "database_specific": {
         "lightwell": {
-          "backport_base_version": "0.21.0",
+          "backport_base_version": "0.21",
           "remediated_version": "0.21.0.rhlw-00007",
           "repository_url": "https://packages.redhat.com/lightwell/java/remediated/"
         }
