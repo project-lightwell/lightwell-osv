@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.9.2",
+  "id": "RHLW-2026-f43854c23d0c0537",
+  "published": "2026-12-01T13:36:28Z",
+  "modified": "2026-12-01T13:36:28Z",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/ronf/asyncssh/releases/tag/v2.23.1",
+      "type": "WEB"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/54xxx/CVE-2026-54590.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/ronf/asyncssh/security/advisories/GHSA-qr67-gv47-xwwh",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54590",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/ronf/asyncssh/commit/3d515ba9ba0cd9990d248bdf62bcf05d51261a88",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-qr67-gv47-xwwh",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/54xxx/CVE-2026-54591.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/ronf/asyncssh/security/advisories/GHSA-2wxc-x7rj-hg8f",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54591",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/ronf/asyncssh/commit/d730803b8e4e94c20c7580d90f94d1e05f9f58de",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-2wxc-x7rj-hg8f",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/ronf/asyncssh/releases/tag/v2.24.0",
+      "type": "WEB"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/62xxx/CVE-2026-62949.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/ronf/asyncssh/security/advisories/GHSA-rw4j-r22c-9gc3",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62949",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/ronf/asyncssh/commit/756cbae5350789ce9735f15f704bae9b5a3608b8",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/ronf/asyncssh/commit/9c354270c009285525e126721e8ed5fbed1f8a67",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-rw4j-r22c-9gc3",
+      "type": "ADVISORY"
+    }
+  ],
+  "summary": "Lightwell Security Advisory: asyncssh 2.23.0+rhlw.1",
+  "details": "Red Hat Lightwell has released asyncssh 2.23.0+rhlw.1 with backported fixes for CVE-2026-54590, CVE-2026-54591, and CVE-2026-62949.\n\nCVE-2026-54590: AsyncSSH AuthorizedKeysFile username substitution bypass through ~ and environment expansion\n\nCVE-2026-54591: AsyncSSH: SCP Path Traversal to Arbitrary File Write\n\nCVE-2026-62949: AsyncSSH: asyncio event-loop freeze via SSH maximum packet size = 0 in SSH_MSG_CHANNEL_OPEN / OPEN_CONFIRMATION\n\nThis patched artifact is a drop-in replacement for asyncssh 2.23.0 from PyPI.",
+  "upstream": [
+    "CVE-2026-54590",
+    "CVE-2026-54591",
+    "CVE-2026-62949",
+    "GHSA-qr67-gv47-xwwh",
+    "GHSA-2wxc-x7rj-hg8f",
+    "GHSA-rw4j-r22c-9gc3"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Red Hat Lightwell:PyPI",
+        "name": "asyncssh",
+        "purl": "pkg:pypi/asyncssh"
+      },
+      "versions": [
+        "2.23.0"
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.23.0+rhlw.1"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "lightwell": {
+          "backport_base_version": "2.23.0",
+          "remediated_version": "2.23.0+rhlw.1",
+          "repository_url": "https://packages.redhat.com/lightwell/python/remediated/"
+        }
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Red Hat Lightwell",
+      "type": "REMEDIATION_DEVELOPER"
+    }
+  ]
+}

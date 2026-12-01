@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.9.2",
+  "id": "RHLW-2026-f0acf82e3c079b00",
+  "published": "2026-11-26T05:36:11Z",
+  "modified": "2026-11-26T05:36:11Z",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/ultrajson/ultrajson/releases/tag/5.13.0",
+      "type": "WEB"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/54xxx/CVE-2026-54911.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/ultrajson/ultrajson/security/advisories/GHSA-3j69-69wj-xqx2",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54911",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/ultrajson/ultrajson/commit/169eaf36b1116fece5034ee79a7a0ef3f6deedcf",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-3j69-69wj-xqx2",
+      "type": "ADVISORY"
+    }
+  ],
+  "summary": "Lightwell Security Advisory: ujson 5.12.1+rhlw.1",
+  "details": "Red Hat Lightwell has released ujson 5.12.1+rhlw.1 with a backported security fix.\n\nCVE-2026-54911: UltraJSON: Malformed/Truncated UTF-8 Accepted and Silently Rewritten in ujson.dumps()\n\nThis patched artifact is a drop-in replacement for ujson 5.12.1 from PyPI.",
+  "upstream": [
+    "CVE-2026-54911",
+    "GHSA-3j69-69wj-xqx2"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Red Hat Lightwell:PyPI",
+        "name": "ujson",
+        "purl": "pkg:pypi/ujson"
+      },
+      "versions": [
+        "5.12.1"
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.12.1+rhlw.1"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "lightwell": {
+          "backport_base_version": "5.12.1",
+          "remediated_version": "5.12.1+rhlw.1",
+          "repository_url": "https://packages.redhat.com/lightwell/python/remediated/"
+        }
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Red Hat Lightwell",
+      "type": "REMEDIATION_DEVELOPER"
+    }
+  ]
+}
