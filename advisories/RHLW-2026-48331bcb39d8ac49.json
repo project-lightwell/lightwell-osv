@@ -2,7 +2,7 @@
   "schema_version": "1.9.2",
   "id": "RHLW-2026-48331bcb39d8ac49",
   "published": "2026-11-19T16:42:58Z",
-  "modified": "2026-11-27T12:57:31Z",
+  "modified": "2026-12-01T20:12:20Z",
   "severity": [
     {
       "type": "CVSS_V3",
@@ -44,7 +44,7 @@
     }
   ],
   "summary": "Lightwell Security Advisory: yamlbeans 1.13.0.rhlw-00005",
-  "details": "Red Hat Lightwell has released com.esotericsoftware.yamlbeans:yamlbeans 1.13.0.rhlw-00005 with backported fixes for CVE-2023-24620 and CVE-2023-24621.\n\nCVE-2023-24620: An issue was discovered in Esoteric YamlBeans through 1.15. A crafted YAML document is able perform am XML Entity Expansion attack against YamlBeans YamlReader. By exploiting the Anchor feature in YAML, it is possible to generate a small YAML document that, when read, is expanded to a large size, causing CPU and memory consumption, such as a Java Out-of-Memory exception.\n\nCVE-2023-24621: An issue was discovered in Esoteric YamlBeans through 1.15. It allows untrusted deserialisation to Java classes by default, where the data and class are controlled by the author of the YAML document being processed.\n\nThis patched artifact is a drop-in replacement for com.esotericsoftware.yamlbeans:yamlbeans 1.13.0 from Maven Central.",
+  "details": "Red Hat Lightwell has released com.esotericsoftware.yamlbeans:yamlbeans 1.13.0.rhlw-00005 with backported fixes for CVE-2023-24620 and CVE-2023-24621.\n\nCVE-2023-24620: An issue was discovered in Esoteric YamlBeans through 1.15. A crafted YAML document is able perform am XML Entity Expansion attack against YamlBeans YamlReader. By exploiting the Anchor feature in YAML, it is possible to generate a small YAML document that, when read, is expanded to a large size, causing CPU and memory consumption, such as a Java Out-of-Memory exception.\n\nCVE-2023-24621: An issue was discovered in Esoteric YamlBeans through 1.15. It allows untrusted deserialisation to Java classes by default, where the data and class are controlled by the author of the YAML document being processed.\n\nThis patched artifact is a drop-in replacement for com.esotericsoftware.yamlbeans:yamlbeans 1.13 from Maven Central.",
   "upstream": [
     "CVE-2023-24620",
     "CVE-2023-24621",
@@ -59,7 +59,7 @@
         "purl": "pkg:maven/com.esotericsoftware.yamlbeans/yamlbeans"
       },
       "versions": [
-        "1.13.0"
+        "1.13"
       ],
       "ranges": [
         {
@@ -76,7 +76,7 @@
       ],
       "database_specific": {
         "lightwell": {
-          "backport_base_version": "1.13.0",
+          "backport_base_version": "1.13",
           "remediated_version": "1.13.0.rhlw-00005",
           "repository_url": "https://packages.redhat.com/lightwell/java/remediated/"
         }
