@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.9.2",
+  "id": "RHLW-2026-8f16817f20370b33",
+  "published": "2026-11-27T12:36:45Z",
+  "modified": "2026-11-27T12:36:45Z",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/pypa/virtualenv/releases/tag/21.14.13",
+      "type": "WEB"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/115xxx/CVE-2026-115586.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-cx6f-vjhg-g3cc",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115586",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/3598e201f6f044e389136b2347a8a919ac03c5f4",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/pull/3466",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-cx6f-vjhg-g3cc",
+      "type": "ADVISORY"
+    }
+  ],
+  "summary": "Lightwell Security Advisory: virtualenv 21.14.12+rhlw.1",
+  "details": "Red Hat Lightwell has released virtualenv 21.14.12+rhlw.1 with a backported security fix.\n\nCVE-2026-115586: virtualenv: Bash activator leaves the --prompt value unescaped in PS1 when promptvars is off, so prompt expansion later executes it (regression in 21.14.9)\n\nThis patched artifact is a drop-in replacement for virtualenv 21.14.12 from PyPI.",
+  "upstream": [
+    "CVE-2026-115586",
+    "GHSA-cx6f-vjhg-g3cc"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Red Hat Lightwell:PyPI",
+        "name": "virtualenv",
+        "purl": "pkg:pypi/virtualenv"
+      },
+      "versions": [
+        "21.14.12"
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "21.14.12+rhlw.1"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "lightwell": {
+          "backport_base_version": "21.14.12",
+          "remediated_version": "21.14.12+rhlw.1",
+          "repository_url": "https://packages.redhat.com/lightwell/python/remediated/"
+        }
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Red Hat Lightwell",
+      "type": "REMEDIATION_DEVELOPER"
+    }
+  ]
+}
