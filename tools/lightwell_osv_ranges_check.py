@@ -426,13 +426,18 @@ def propose_fix(intervals, misleading):
 
     Rule 3 — the lowest branch keeps `introduced: 0`; it excludes nothing.
 
+    Rule 4 — only when the base sorts below the fixed build. PME/GME publish qualifier
+    versions in OSGi form (guava 32.1.2-jre -> 32.1.2.jre-rhlw-00001), and the upstream
+    base then sorts ABOVE its own Lightwell build in Maven order. A range starting at that
+    base would be empty, so such an advisory keeps its current `introduced`.
+
     Note: tiling on the previous branch's `fixed` does NOT work, because `introduced`
     is inclusive — that build lands exactly on the boundary and stays in range.
     """
     proposals, proposed, blocked = [], [], []
     for iv in intervals:
         new_intro = iv.introduced
-        if iv.base:
+        if iv.base and version_cmp(iv.ecosystem, iv.base, iv.fixed) < 0:
             trial = Interval(iv.record_id, iv.ecosystem, iv.name, iv.base, iv.fixed,
                              iv.base, iv.remediated, iv.cves)
             excluded = [o for o in intervals
@@ -664,6 +669,20 @@ def self_test():
           "N keeps 0 (L-1.2.11 is missing CVE-B, so N still applies to it)")
     check(len(find_false_negatives(mc, mc_ivs)) == 0,
           "multi-CVE case: zero false negatives (correctness over tidiness)")
+
+    print("Rule 4 — OSGi-form qualifier builds: never scope to a base that sorts above the fix:")
+    check(maven_cmp("30.1.1-android", "30.1.1.android-rhlw-00002") > 0,
+          "30.1.1-android > 30.1.1.android-rhlw-00002 (OSGi-form build sorts below its base)")
+    gv = [
+        Interval("G-1", eco, "t:guava", "0", "30.1.1.android-rhlw-00001", "30.1.1-android",
+                 "30.1.1.android-rhlw-00001", {"CVE-G"}),
+        Interval("G-2", eco, "t:guava", "30.1.1.android", "30.1.1.android-rhlw-00002", "30.1.1-android",
+                 "30.1.1.android-rhlw-00002", {"CVE-G"}),
+    ]
+    gp, g_ivs, _ = propose_fix(gv, detect_overlaps(gv))
+    check(not gp, "no proposal: scoping G-2 to its base would give an empty range")
+    check(next(i for i in g_ivs if i.record_id == "G-2").introduced == "30.1.1.android",
+          "G-2 keeps its line-scoped introduced (30.1.1.android)")
 
     print("Different-CVE ranges on same package — NOT reported (not our problem):")
     ivs2 = [

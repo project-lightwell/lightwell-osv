@@ -427,12 +427,18 @@ def _check_lineage(entry, lw, pre, F):
     if versions and base not in versions:
         F.append(Finding("WARNING", "LIGHTWELL:VERSIONS_MISSING_BASE",
                          f"{pre}: versions[] does not contain backport_base_version {base!r}"))
+    # Maven: the OSGi form of the base also scopes a range to its line. It is the only way to scope a
+    # qualifier line (guava 32.1.2-jre), whose base sorts above its OSGi-form Lightwell build.
+    allowed = {"0", base}
+    if entry.get("package", {}).get("ecosystem", "").endswith("Maven"):
+        allowed.add(osgi_version(base))
     for j, rng in enumerate(entry.get("ranges", [])):
         intro = [e["introduced"] for e in rng.get("events", []) if "introduced" in e]
         for v in intro:
-            if v not in ("0", base):
+            if v not in allowed:
                 F.append(Finding("WARNING", "LIGHTWELL:INTRODUCED_NOT_0_OR_BASE",
-                                 f"{pre}.ranges[{j}]: introduced {v!r} is neither '0' nor backport_base_version {base!r}"))
+                                 f"{pre}.ranges[{j}]: introduced {v!r} is neither '0' nor backport_base_version {base!r}"
+                                 f" (or its OSGi form)"))
 
 
 def _check_fixed_matches(entry, lw, pre, F):
