@@ -2,7 +2,7 @@
   "schema_version": "1.9.2",
   "id": "RHLW-2026-19a4c1f478f28da2",
   "published": "2026-11-23T17:41:02Z",
-  "modified": "2026-11-23T17:41:02Z",
+  "modified": "2026-12-02T07:59:54Z",
   "severity": [
     {
       "type": "CVSS_V3",
@@ -248,7 +248,7 @@
     }
   ],
   "summary": "Lightwell Security Advisory: guava 19.0.0.rhlw-00001",
-  "details": "Red Hat Lightwell has released com.google.guava:guava 19.0.0.rhlw-00001 with backported fixes for CVE-2018-10237, CVE-2023-2976, and CVE-2026-102554.\n\nCVE-2018-10237: Unbounded memory allocation in Google Guava 11.0 through 24.x before 24.1.1 allows remote attackers to conduct denial of service attacks against servers that depend on this library and deserialize attacker-provided data, because the AtomicDoubleArray class (when serialized with Java serialization) and the CompoundOrdering class (when serialized with GWT serialization) perform eager allocation without appropriate checks on what a client has sent and whether the data size is reasonable.\n\nCVE-2023-2976: Use of temporary directory for file creation in `FileBackedOutputStream` in Guava\n\nCVE-2026-102554: Denial of Service via Eager Array Allocation During Deserialization in Guava\n\nThis patched artifact is a drop-in replacement for com.google.guava:guava 19.0.0 from Maven Central.",
+  "details": "Red Hat Lightwell has released com.google.guava:guava 19.0.0.rhlw-00001 with backported fixes for CVE-2018-10237, CVE-2023-2976, and CVE-2026-102554.\n\nCVE-2018-10237: Unbounded memory allocation in Google Guava 11.0 through 24.x before 24.1.1 allows remote attackers to conduct denial of service attacks against servers that depend on this library and deserialize attacker-provided data, because the AtomicDoubleArray class (when serialized with Java serialization) and the CompoundOrdering class (when serialized with GWT serialization) perform eager allocation without appropriate checks on what a client has sent and whether the data size is reasonable.\n\nCVE-2023-2976: Use of temporary directory for file creation in `FileBackedOutputStream` in Guava\n\nCVE-2026-102554: Denial of Service via Eager Array Allocation During Deserialization in Guava\n\nThis patched artifact is a drop-in replacement for com.google.guava:guava 19.0 from Maven Central.",
   "upstream": [
     "CVE-2018-10237",
     "CVE-2023-2976",
@@ -265,7 +265,7 @@
         "purl": "pkg:maven/com.google.guava/guava"
       },
       "versions": [
-        "19.0.0"
+        "19.0"
       ],
       "ranges": [
         {
@@ -282,7 +282,7 @@
       ],
       "database_specific": {
         "lightwell": {
-          "backport_base_version": "19.0.0",
+          "backport_base_version": "19.0",
           "remediated_version": "19.0.0.rhlw-00001",
           "repository_url": "https://packages.redhat.com/lightwell/java/remediated/"
         }
