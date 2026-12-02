@@ -2,7 +2,7 @@
   "schema_version": "1.9.2",
   "id": "RHLW-2026-4320cfb39177a836",
   "published": "2026-11-20T22:46:13Z",
-  "modified": "2026-11-20T22:46:13Z",
+  "modified": "2026-12-02T09:02:51Z",
   "severity": [
     {
       "type": "CVSS_V3",
@@ -148,7 +148,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "1.6.8"
             },
             {
               "fixed": "1.6.8+rhlw.1"
