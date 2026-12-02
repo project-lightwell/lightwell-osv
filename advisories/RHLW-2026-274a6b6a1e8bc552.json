@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.9.2",
+  "id": "RHLW-2026-274a6b6a1e8bc552",
+  "published": "2026-12-01T23:47:05Z",
+  "modified": "2026-12-01T23:47:05Z",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:L/A:L"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://spring.io/security/cve-2026-41719",
+      "type": "WEB"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/41xxx/CVE-2026-41719.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41719",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-xg2j-3hj6-pc24",
+      "type": "ADVISORY"
+    }
+  ],
+  "summary": "Lightwell Security Advisory: spring-data-keyvalue 3.3.13.rhlw-00001",
+  "details": "Red Hat Lightwell has released org.springframework.data:spring-data-keyvalue 3.3.13.rhlw-00001 with a backported security fix.\n\nCVE-2026-41719: Spring Data KeyValue - SpEL Injection vulnerability in SpelPropertyComparator\n\nThis patched artifact is a drop-in replacement for org.springframework.data:spring-data-keyvalue 3.3.13 from Maven Central.",
+  "upstream": [
+    "CVE-2026-41719",
+    "GHSA-xg2j-3hj6-pc24"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Red Hat Lightwell:Maven",
+        "name": "org.springframework.data:spring-data-keyvalue",
+        "purl": "pkg:maven/org.springframework.data/spring-data-keyvalue"
+      },
+      "versions": [
+        "3.3.13"
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.3.13.rhlw-00001"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "lightwell": {
+          "backport_base_version": "3.3.13",
+          "remediated_version": "3.3.13.rhlw-00001",
+          "repository_url": "https://packages.redhat.com/lightwell/java/remediated/"
+        }
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Red Hat Lightwell",
+      "type": "REMEDIATION_DEVELOPER"
+    }
+  ]
+}
