@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.9.2",
+  "id": "RHLW-2026-c266a946eb70962b",
+  "published": "2026-12-02T13:16:11Z",
+  "modified": "2026-12-02T13:16:11Z",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2022/29xxx/CVE-2022-29546.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/HtmlUnit/htmlunit-neko/security/advisories/GHSA-6jmm-mp6w-4rrg",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-29546",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-6jmm-mp6w-4rrg",
+      "type": "ADVISORY"
+    }
+  ],
+  "summary": "Lightwell Security Advisory: neko-htmlunit 2.60.0.rhlw-00001",
+  "details": "Red Hat Lightwell has released net.sourceforge.htmlunit:neko-htmlunit 2.60.0.rhlw-00001 with a backported security fix.\n\nCVE-2022-29546: HtmlUnit NekoHtml Parser before 2.61.0 suffers from a denial of service vulnerability. Crafted input associated with the parsing of Processing Instruction (PI) data leads to heap memory consumption. This is similar to CVE-2022-28366 but affects a much later version of the product.\n\nThis patched artifact is a drop-in replacement for net.sourceforge.htmlunit:neko-htmlunit 2.60.0 from Maven Central.",
+  "upstream": [
+    "CVE-2022-29546",
+    "GHSA-6jmm-mp6w-4rrg"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Red Hat Lightwell:Maven",
+        "name": "net.sourceforge.htmlunit:neko-htmlunit",
+        "purl": "pkg:maven/net.sourceforge.htmlunit/neko-htmlunit"
+      },
+      "versions": [
+        "2.60.0"
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.60.0.rhlw-00001"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "lightwell": {
+          "backport_base_version": "2.60.0",
+          "remediated_version": "2.60.0.rhlw-00001",
+          "repository_url": "https://packages.redhat.com/lightwell/java/remediated/"
+        }
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Red Hat Lightwell",
+      "type": "REMEDIATION_DEVELOPER"
+    }
+  ]
+}
