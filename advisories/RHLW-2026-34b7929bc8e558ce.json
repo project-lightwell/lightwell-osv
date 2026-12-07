@@ -1,0 +1,420 @@
+{
+  "schema_version": "1.9.2",
+  "id": "RHLW-2026-34b7929bc8e558ce",
+  "published": "2026-12-02T14:44:58Z",
+  "modified": "2026-12-02T14:44:58Z",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/pypa/virtualenv/releases/tag/21.14.2",
+      "type": "WEB"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113732.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-c947-3pg5-gm8q",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113732",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/3bddeaf8d02c3ee7f576503efb082f8f494cfcab",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-c947-3pg5-gm8q",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/releases/tag/21.14.9",
+      "type": "WEB"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113718.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-394h-qwmc-48pf",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113718",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/e5fc2e6e189a877ff559af288919e3525d13e5e0",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/pull/3432",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-394h-qwmc-48pf",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113721.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-558c-9hv2-4prj",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113721",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/d25f28699eefb1fc34a251e5adf2b5de844c36cd",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/pull/3431",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-558c-9hv2-4prj",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113716.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-cw65-gx24-rc82",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113716",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/554d9f9d4f7758f5cf53f993031e29787f1f74c5",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/pull/3429",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-cw65-gx24-rc82",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113714.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-494p-63j8-28p3",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113714",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/7babec66e043e1cc8bc66869a063653898719d96",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/pull/3430",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-494p-63j8-28p3",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113722.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-c978-59m8-c77v",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113722",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/2519941bed33ee0d3ac99277f67913e439e476a9",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/pull/3417",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-c978-59m8-c77v",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113776.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-8rjx-v5ww-45pp",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113776",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/602b26623a724827ff171bf11fef4ad186d01f74",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-8rjx-v5ww-45pp",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113715.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-qmx5-4p3x-wvqf",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113715",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/b0008a58885ded9227faf8f910c6c402712c750a",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/pull/3426",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-qmx5-4p3x-wvqf",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113724.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-43mp-35q3-x3fq",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113724",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/2bfdc0230d1b2685fedfcfe66c835b9a2ec7c440",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/pull/3427",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-43mp-35q3-x3fq",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113720.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-fc2g-4w5p-6whm",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113720",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/35f0b33562790176dd186d0a3c517af3acc7a0e1",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/pull/3425",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-fc2g-4w5p-6whm",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113719.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-hhxq-47xx-j5xx",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113719",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/e3cea6fa10a50fa29cf1fdddd772458fba076d5f",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/pull/3428",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-hhxq-47xx-j5xx",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113723.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-6w3r-xr62-4xcp",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113723",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/5f48d711731311428aebfae61d46957762155b22",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/pull/3418",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-6w3r-xr62-4xcp",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/releases/tag/21.14.7",
+      "type": "WEB"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113725.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-vxj4-q4g9-crj7",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113725",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/c3104e02474b652832a9bbaae79f6e1696296932",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-vxj4-q4g9-crj7",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/releases/tag/21.14.4",
+      "type": "WEB"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/113xxx/CVE-2026-113726.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/security/advisories/GHSA-5vjq-rrrf-7h2q",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113726",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/pypa/virtualenv/commit/5b915367da82bd024b2a0d28d2f98007034b4aa2",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-5vjq-rrrf-7h2q",
+      "type": "ADVISORY"
+    }
+  ],
+  "summary": "Lightwell Security Advisory: virtualenv 21.12.1+rhlw.1",
+  "details": "Red Hat Lightwell has released virtualenv 21.12.1+rhlw.1 with backported fixes for CVE-2026-113732, CVE-2026-113718, CVE-2026-113721, CVE-2026-113716, CVE-2026-113714, CVE-2026-113722, CVE-2026-113776, CVE-2026-113715, CVE-2026-113724, CVE-2026-113720, CVE-2026-113719, CVE-2026-113723, CVE-2026-113725, and CVE-2026-113726.\n\nCVE-2026-113732: virtualenv activate.fish runs commands from a path or prompt with a backslash before a quote\n\nCVE-2026-113718: virtualenv: Xonsh activation literals depend on the script decoding codec\n\nCVE-2026-113721: virtualenv: Generated files can follow existing destination links\n\nCVE-2026-113716: virtualenv: Builtin creation follows linked environment directories\n\nCVE-2026-113714: virtualenv: Downloaded wheel selection and caching precede verification\n\nCVE-2026-113722: virtualenv: Generated POSIX console launchers interpret destination paths as shell syntax\n\nCVE-2026-113776: virtualenv activation scripts run code from a path that contains a placeholder name\n\nCVE-2026-113715: virtualenv: Venv configuration readback can reinterpret path boundaries\n\nCVE-2026-113724: virtualenv: Deletion recovery can change a symlink target's mode\n\nCVE-2026-113720: virtualenv: Seeded files retain permissions from an older cache\n\nCVE-2026-113719: virtualenv: Seed replacement does not contain metadata deletion paths\n\nCVE-2026-113723: virtualenv: Bash prompt values can change meaning under older compatibility modes\n\nCVE-2026-113725: virtualenv bash activate runs commands from an environment name with a backslash before $\n\nCVE-2026-113726: virtualenv activate runs commands from the environment name in zsh with PROMPT_SUBST\n\nThis patched artifact is a drop-in replacement for virtualenv 21.12.1 from PyPI.",
+  "upstream": [
+    "CVE-2026-113732",
+    "CVE-2026-113718",
+    "CVE-2026-113721",
+    "CVE-2026-113716",
+    "CVE-2026-113714",
+    "CVE-2026-113722",
+    "CVE-2026-113776",
+    "CVE-2026-113715",
+    "CVE-2026-113724",
+    "CVE-2026-113720",
+    "CVE-2026-113719",
+    "CVE-2026-113723",
+    "CVE-2026-113725",
+    "CVE-2026-113726",
+    "GHSA-c947-3pg5-gm8q",
+    "GHSA-394h-qwmc-48pf",
+    "GHSA-558c-9hv2-4prj",
+    "GHSA-cw65-gx24-rc82",
+    "GHSA-494p-63j8-28p3",
+    "GHSA-c978-59m8-c77v",
+    "GHSA-8rjx-v5ww-45pp",
+    "GHSA-qmx5-4p3x-wvqf",
+    "GHSA-43mp-35q3-x3fq",
+    "GHSA-fc2g-4w5p-6whm",
+    "GHSA-hhxq-47xx-j5xx",
+    "GHSA-6w3r-xr62-4xcp",
+    "GHSA-vxj4-q4g9-crj7",
+    "GHSA-5vjq-rrrf-7h2q"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Red Hat Lightwell:PyPI",
+        "name": "virtualenv",
+        "purl": "pkg:pypi/virtualenv"
+      },
+      "versions": [
+        "21.12.1"
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "21.12.1+rhlw.1"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "lightwell": {
+          "backport_base_version": "21.12.1",
+          "remediated_version": "21.12.1+rhlw.1",
+          "repository_url": "https://packages.redhat.com/lightwell/python/remediated/"
+        }
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Red Hat Lightwell",
+      "type": "REMEDIATION_DEVELOPER"
+    }
+  ]
+}
