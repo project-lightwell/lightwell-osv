@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.9.2",
+  "id": "RHLW-2026-114892369c280365",
+  "published": "2026-12-02T16:44:45Z",
+  "modified": "2026-12-02T16:44:45Z",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://repo.maven.apache.org/maven2",
+      "type": "WEB"
+    },
+    {
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-54512",
+      "type": "WEB"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/110xxx/CVE-2026-110879.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-j3rv-43j4-c7qm",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-m8xf-2cr7-77ph",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110879",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind",
+      "type": "PACKAGE"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/19xxx/CVE-2026-19032.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-wjgm-6hv5-3cvf",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19032",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/commit/cc6756b61ed90b6b9227f670e0408d5d9bd48551",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/commit/ce26eda3481cd796f76ba4c53ffe1da23b53f166",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/commit/d94bb632becfe0ba96926b9909ab06d1f87aad6d",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/pull/6129",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-wjgm-6hv5-3cvf",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/59xxx/CVE-2026-59889.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-5gvw-p9qm-jgwh",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59889",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/issues/6060",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/commit/d627a8a86fcb062429282f79f3f256f181ed2c7b",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/pull/6056",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-5gvw-p9qm-jgwh",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/68xxx/CVE-2026-68497.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-q4xh-88c3-wmh7",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68497",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/commit/a99b7e74c8928f43f6975773a8c862c8316178bd",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/pull/6127",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-q4xh-88c3-wmh7",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/77xxx/CVE-2026-77310.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-vvgp-rfg2-7rr6",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77310",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-vvgp-rfg2-7rr6",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/83xxx/CVE-2026-83557.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-gx83-3vf8-gh7j",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83557",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/issues/6156",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/commit/eb3b7fc0f9c0d27f471550ac3316b17d1987388f",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/pull/6155",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-gx83-3vf8-gh7j",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/91xxx/CVE-2026-91776.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-wv8q-qhhj-9h54",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91776",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/issues/6203",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-wv8q-qhhj-9h54",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/91xxx/CVE-2026-91777.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-cxp5-3px4-pw24",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91777",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/FasterXML/jackson-databind/issues/6204",
+      "type": "REPORT"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-cxp5-3px4-pw24",
+      "type": "ADVISORY"
+    }
+  ],
+  "summary": "Lightwell Security Advisory: jackson-databind 2.13.4.1-rhlw-00040",
+  "details": "Red Hat Lightwell has released com.fasterxml.jackson.core:jackson-databind 2.13.4.1-rhlw-00040 with backported fixes for CVE-2026-110879, CVE-2026-19032, CVE-2026-59889, CVE-2026-68497, CVE-2026-77310, CVE-2026-83557, CVE-2026-91776, and CVE-2026-91777.\n\nCVE-2026-110879: jackson-databind: PolymorphicTypeValidator bypass via generic type arguments and array element types allows arbitrary class instantiation (incomplete fix for CVE-2026-54512)\n\nCVE-2026-19032: jackson-databind resolves attacker-controlled URI schemes when deserializing java.nio.file.Path\n\nCVE-2026-59889: jackson-databind: @JsonView ypassed for @JsonUnwrapped container properties on deserialization\n\nCVE-2026-68497: jackson-databind: unbounded numeric parse in Duration and XMLGregorianCalendar deserialization allows CPU denial of service\n\nCVE-2026-77310: jackson-databind: Eager DNS resolution (SSRF) still present in InetAddress deserialization (Incomplete fix for CVE-2026-54514)\n\nCVE-2026-83557: jackson-databind omits java.lang.Comparable from DefaultBaseTypeLimitingValidator's unsafe base types\n\nCVE-2026-91776: jackson-databind: unbounded growth of the type id cache in TypeDeserializerBase retains every unknown raw type ID\n\nCVE-2026-91777: jackson-databind: quadratic forward-reference completion in Collection and Map deserializers\n\nThis patched artifact is a drop-in replacement for com.fasterxml.jackson.core:jackson-databind 2.13.4.1 from Maven Central.",
+  "upstream": [
+    "CVE-2026-110879",
+    "CVE-2026-19032",
+    "CVE-2026-59889",
+    "CVE-2026-68497",
+    "CVE-2026-77310",
+    "CVE-2026-83557",
+    "CVE-2026-91776",
+    "CVE-2026-91777",
+    "GHSA-wjgm-6hv5-3cvf",
+    "GHSA-5gvw-p9qm-jgwh",
+    "GHSA-q4xh-88c3-wmh7",
+    "GHSA-vvgp-rfg2-7rr6",
+    "GHSA-gx83-3vf8-gh7j",
+    "GHSA-wv8q-qhhj-9h54",
+    "GHSA-cxp5-3px4-pw24"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Red Hat Lightwell:Maven",
+        "name": "com.fasterxml.jackson.core:jackson-databind",
+        "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+      },
+      "versions": [
+        "2.13.4.1"
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.13.4.1-rhlw-00040"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "lightwell": {
+          "backport_base_version": "2.13.4.1",
+          "remediated_version": "2.13.4.1-rhlw-00040",
+          "repository_url": "https://packages.redhat.com/lightwell/java/remediated/"
+        }
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Red Hat Lightwell",
+      "type": "REMEDIATION_DEVELOPER"
+    }
+  ]
+}
