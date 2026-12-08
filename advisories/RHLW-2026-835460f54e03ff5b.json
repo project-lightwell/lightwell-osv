@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.9.2",
+  "id": "RHLW-2026-835460f54e03ff5b",
+  "published": "2026-12-05T13:06:14Z",
+  "modified": "2026-12-05T13:06:14Z",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://github.com/facelessuser/soupsieve/releases/tag/2.8.4",
+      "type": "WEB"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/49xxx/CVE-2026-49476.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/facelessuser/soupsieve/security/advisories/GHSA-2wc2-fm75-p42x",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49476",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/facelessuser/soupsieve/commit/28108ab805818c832d9568142a99844fd95a0d39",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-2wc2-fm75-p42x",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/facelessuser/soupsieve/releases/tag/2.9",
+      "type": "WEB"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/85xxx/CVE-2026-85999.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/facelessuser/soupsieve/security/advisories/GHSA-j934-xhv5-fg8f",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85999",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/facelessuser/soupsieve/commit/cf198fcddc9230f06ed39f974eba0ce076b85cda",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-j934-xhv5-fg8f",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/86xxx/CVE-2026-86000.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/facelessuser/soupsieve/security/advisories/GHSA-gjv8-xp57-g29c",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86000",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/facelessuser/soupsieve/commit/ce44e4996e6632871c18cdd7a7fb641be8ef34ef",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-gjv8-xp57-g29c",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/49xxx/CVE-2026-49477.json",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/facelessuser/soupsieve/security/advisories/GHSA-836r-79rf-4m37",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49477",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://github.com/facelessuser/soupsieve/commit/eb4397618709186c109400448c6043b728217dc3",
+      "type": "FIX"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-836r-79rf-4m37",
+      "type": "ADVISORY"
+    }
+  ],
+  "summary": "Lightwell Security Advisory: soupsieve 2.7+rhlw.1",
+  "details": "Red Hat Lightwell has released soupsieve 2.7+rhlw.1 with backported fixes for CVE-2026-49476, CVE-2026-85999, CVE-2026-86000, and CVE-2026-49477.\n\nCVE-2026-49476: Soup Sieve: Memory Exhaustion via Large Comma-Separated Selector Lists in soupsieve\n\nCVE-2026-85999: Soup Sieve: Polynomial-time ReDoS (O(n\u00b2)) in the whitespace/comment trimming regex `RE_WS_END` (triggers on VALID selectors)\n\nCVE-2026-86000: Soup Sieve: Polynomial-time ReDoS (O(n\u00b2)) in the `IDENTIFIER` / `VALUE` selector sub-patterns\n\nCVE-2026-49477: Soup Sieve: Regular Expression Denial of Service (ReDoS) in soupsieve Selector Parser\n\nThis patched artifact is a drop-in replacement for soupsieve 2.7 from PyPI.",
+  "upstream": [
+    "CVE-2026-49476",
+    "CVE-2026-85999",
+    "CVE-2026-86000",
+    "CVE-2026-49477",
+    "GHSA-2wc2-fm75-p42x",
+    "GHSA-j934-xhv5-fg8f",
+    "GHSA-gjv8-xp57-g29c",
+    "GHSA-836r-79rf-4m37"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Red Hat Lightwell:PyPI",
+        "name": "soupsieve",
+        "purl": "pkg:pypi/soupsieve"
+      },
+      "versions": [
+        "2.7"
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.7+rhlw.1"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "lightwell": {
+          "backport_base_version": "2.7",
+          "remediated_version": "2.7+rhlw.1",
+          "repository_url": "https://packages.redhat.com/lightwell/python/remediated/"
+        }
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Red Hat Lightwell",
+      "type": "REMEDIATION_DEVELOPER"
+    }
+  ]
+}
