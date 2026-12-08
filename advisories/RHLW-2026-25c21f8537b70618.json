@@ -2,7 +2,8 @@
   "schema_version": "1.9.2",
   "id": "RHLW-2026-25c21f8537b70618",
   "published": "2026-12-03T10:12:10Z",
-  "modified": "2026-12-03T10:12:10Z",
+  "modified": "2026-12-08T19:34:40Z",
+  "withdrawn": "2026-12-08T19:34:40Z",
   "severity": [
     {
       "type": "CVSS_V3",
@@ -260,7 +261,7 @@
     }
   ],
   "summary": "Lightwell Security Advisory: log4j 2.7.0.rhlw-00001",
-  "details": "Red Hat Lightwell has released org.apache.logging.log4j:log4j 2.7.0.rhlw-00001 with a backported security fix.\n\nCVE-2017-5645: In Apache Log4j 2.x before 2.8.2, when using the TCP socket server or UDP socket server to receive serialized log events from another application, a specially crafted binary payload can be sent that, when deserialized, can execute arbitrary code.\n\nThis patched artifact is a drop-in replacement for org.apache.logging.log4j:log4j 2.7.0 from Maven Central.",
+  "details": "Red Hat Lightwell has released org.apache.logging.log4j:log4j 2.7.0.rhlw-00001 with a backported security fix.\n\nCVE-2017-5645: In Apache Log4j 2.x before 2.8.2, when using the TCP socket server or UDP socket server to receive serialized log events from another application, a specially crafted binary payload can be sent that, when deserialized, can execute arbitrary code.\n\nThis patched artifact is a drop-in replacement for org.apache.logging.log4j:log4j 2.7 from Maven Central.",
   "upstream": [
     "CVE-2017-5645",
     "GHSA-fxph-q3j8-mv87"
@@ -273,7 +274,7 @@
         "purl": "pkg:maven/org.apache.logging.log4j/log4j"
       },
       "versions": [
-        "2.7.0"
+        "2.7"
       ],
       "ranges": [
         {
@@ -290,7 +291,7 @@
       ],
       "database_specific": {
         "lightwell": {
-          "backport_base_version": "2.7.0",
+          "backport_base_version": "2.7",
           "remediated_version": "2.7.0.rhlw-00001",
           "repository_url": "https://packages.redhat.com/lightwell/java/remediated/"
         }
