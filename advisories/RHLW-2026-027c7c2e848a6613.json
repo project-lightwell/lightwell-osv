@@ -2,7 +2,8 @@
   "schema_version": "1.9.2",
   "id": "RHLW-2026-027c7c2e848a6613",
   "published": "2026-11-19T16:37:17Z",
-  "modified": "2026-12-02T07:59:54Z",
+  "modified": "2026-12-17T19:24:22Z",
+  "withdrawn": "2026-12-17T19:24:22Z",
   "severity": [
     {
       "type": "CVSS_V3",
