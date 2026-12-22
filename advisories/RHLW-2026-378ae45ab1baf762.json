@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.9.2",
+  "id": "RHLW-2026-378ae45ab1baf762",
+  "published": "2026-12-16T13:50:49Z",
+  "modified": "2026-12-16T13:50:49Z",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15565",
+      "type": "ADVISORY"
+    }
+  ],
+  "summary": "Lightwell Security Advisory: undertow-websockets-jsr 2.3.21.Final-rhlw-00001",
+  "details": "Red Hat Lightwell has released io.undertow:undertow-websockets-jsr 2.3.21.Final-rhlw-00001 with a backported security fix.\n\nCVE-2026-15565: A flaw was found in Undertow. A remote attacker can cause Out of Memory on websockets endpoint without authentication on any @ServerEndpoint class that has any @OnMessage method. This allows an attacker to cause Denial of Service attack without authentication and using only a standard WebSocket handshake.\n\nThis patched artifact is a drop-in replacement for io.undertow:undertow-websockets-jsr 2.3.21.Final from Maven Central.",
+  "upstream": [
+    "CVE-2026-15565"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Red Hat Lightwell:Maven",
+        "name": "io.undertow:undertow-websockets-jsr",
+        "purl": "pkg:maven/io.undertow/undertow-websockets-jsr"
+      },
+      "versions": [
+        "2.3.21.Final"
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.3.21.Final-rhlw-00001"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "lightwell": {
+          "backport_base_version": "2.3.21.Final",
+          "remediated_version": "2.3.21.Final-rhlw-00001",
+          "repository_url": "https://packages.redhat.com/lightwell/java/remediated/"
+        }
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "Red Hat Lightwell",
+      "type": "REMEDIATION_DEVELOPER"
+    }
+  ]
+}
